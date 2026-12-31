@@ -1,10 +1,9 @@
 {
- "ver": "202612311730",
- "file": "DanFile-202612311730.exe",
- "size": 10505728,
- "sha256": "6860ecdf9d76f5905d58006f201e85c747e51e85d7b507c1396a4adbfa6d7aca",
+ "ver": "202612311745",
+ "file": "DanFile-202612311745.exe",
+ "size": 10506240,
+ "sha256": "10bcbd9080bf074fb6992ff7a9c4aa9a18e9bbc6d33aece28e33921bca8ca55f",
  "ghi": [
-  "Danh sách chỉ hiện đơn đã chọn ở nút Chọn file và file anh tự thêm từ máy. File app lấy sẵn từ các bản trước không còn tự tràn ra màn hình.",
-  "Nếu còn file lấy từ trước, app báo 1 dòng phía trên: bấm Hiện ra để in, hoặc Bỏ khỏi app. File trên Drive không bị xoá."
+  "Nút Bỏ tất cả khỏi danh sách giờ bỏ luôn file anh tự thêm từ máy (trước đây các file này cứ nằm lại mỗi lần mở app). File gốc trong máy không bị xoá."
  ]
 }
