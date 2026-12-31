@@ -1,0 +1,11 @@
+{
+ "ver": "202612311500",
+ "file": "DanFile-202612311500.exe",
+ "size": 10468864,
+ "sha256": "8e8ecef98470e22adcb7afbf5fbf674fff3027b8ad39742e3f857292a53a775a",
+ "ghi": [
+  "Nút ⚡ Gom đơn dễ ở bước 1: gom card, hộp card, pos, poster, banner, strip cỡ chuẩn đã rõ cán thành từng nhóm cùng cỡ, giấy, cán, mặt. Bấm 1 nhóm (hoặc In tất cả) là app tick đơn và in gộp.",
+  "Tra cán màng trên Press: nhập mã API Press ở Cài đặt, đơn không ghi cán trong tên sẽ tự hỏi Press (có công đoạn Cán màng là có cán). Đơn có SP cán lẫn không cán thì vẫn chọn tay.",
+  "Hướng dẫn có thêm mục Cách đặt tên thư mục đơn để app tự nhận giấy, cỡ, mặt, cán."
+ ]
+}
