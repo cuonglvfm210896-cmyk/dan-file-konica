@@ -1,9 +1,12 @@
 {
- "ver": "202612311745",
- "file": "DanFile-202612311745.exe",
- "size": 10506240,
- "sha256": "10bcbd9080bf074fb6992ff7a9c4aa9a18e9bbc6d33aece28e33921bca8ca55f",
+ "ver": "202612311830",
+ "file": "DanFile-202612311830.exe",
+ "size": 10514944,
+ "sha256": "90bd808c0d673b4d029e270bb48da35885891c266302faf1ff4673bbc8732bca",
  "ghi": [
-  "Nút Bỏ tất cả khỏi danh sách giờ bỏ luôn file anh tự thêm từ máy (trước đây các file này cứ nằm lại mỗi lần mở app). File gốc trong máy không bị xoá."
+  "Lô bế có cán màng: app in mũi tên đỏ dài 2 cm, nét mảnh, ở góc phải trên của tờ để chỉ chiều rọc màng (sang phải). Có ô tick ở bước 2 để thêm hoặc bỏ mũi tên cho từng lô, đổi chiều ở Cài đặt.",
+  "File dàn sẵn cho máy bế (tên có FILE-IN hoặc in4to) giờ in được nguyên tờ đúng khổ, mỗi file 1 lô riêng. Nhớ chọn khổ tờ đúng 21 x 32,5.",
+  "File LINE-BE (đường bế) bị báo đỏ để không in nhầm.",
+  "Đơn ghi card tròn 4cm được hiểu là hình tròn 4 cm, trước đây bị hiểu nhầm là card 5,5 x 9."
  ]
 }
