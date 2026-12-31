@@ -1,14 +1,10 @@
 {
- "ver": "202612311700",
- "file": "DanFile-202612311700.exe",
- "size": 10504192,
- "sha256": "52c243c482dea83c60295b88088c3b7bd58e8d7810fcb71bea88f9762cc5332f",
+ "ver": "202612311730",
+ "file": "DanFile-202612311730.exe",
+ "size": 10505728,
+ "sha256": "6860ecdf9d76f5905d58006f201e85c747e51e85d7b507c1396a4adbfa6d7aca",
  "ghi": [
-  "Nút Chọn file thay nút Cập nhật: mở cửa sổ liệt kê mọi đơn của ngày trên Drive, chia theo ca, ghi rõ chưa in hay đã in lúc mấy giờ. Tick đơn (hoặc Chọn tất cả, tick cả ca) rồi bấm In các đơn này thì đơn mới xổ xuống danh sách.",
-  "Đơn in xong tự chuyển vào thư mục xong trong thư mục ngày trên Drive (giữ theo ca). Đơn nhiều sản phẩm chỉ chuyển khi in đủ. Lô bị huỷ thì đơn ở nguyên chỗ.",
-  "In lại đơn đã in: trong cửa sổ Chọn file bấm lọc Đã in, tick đơn, app hỏi lại rồi cho in.",
-  "Đơn chưa có ko- vẫn hiện (chữ mờ) và chọn được. Đơn huy hiệu, quạt, kẹp, photobook, pola, móc khoá hiện nhưng không tick được vì in ngoài app.",
-  "Trên danh sách có ô đặt cán màng cho mọi đơn đã tick và nút Bỏ tất cả. Mục Đang in, đã in ghi rõ mã đơn của từng lô.",
-  "Thêm file từ máy nhớ thư mục lần trước: lần đầu mở tới thư mục đơn của ngày, các lần sau tự mở đúng chỗ đó."
+  "Danh sách chỉ hiện đơn đã chọn ở nút Chọn file và file anh tự thêm từ máy. File app lấy sẵn từ các bản trước không còn tự tràn ra màn hình.",
+  "Nếu còn file lấy từ trước, app báo 1 dòng phía trên: bấm Hiện ra để in, hoặc Bỏ khỏi app. File trên Drive không bị xoá."
  ]
 }
