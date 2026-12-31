@@ -1,13 +1,11 @@
 {
- "ver": "202612311930",
- "file": "DanFile-202612311930.exe",
- "size": 10539008,
- "sha256": "e13b880e01485cc57e70a2de3be16edaba6cbd20fd4c1bbf64bcb1fcd9e2d371",
+ "ver": "202612312000",
+ "file": "DanFile-202612312000.exe",
+ "size": 10556416,
+ "sha256": "77007066724368c8ce510d8e66320aed99581226598e6c11784c5aa15b4ee9f5",
  "ghi": [
-  "Thêm mục Sticker trên thanh đầu: chọn hình, chọn khổ tờ, gõ đường kính tem, gõ số lượng là app tự dàn kín tờ, không cần khuôn có sẵn. Mỗi đơn in riêng.",
-  "Sticker có nút bật tắt 4 dấu chấm cho máy bế demi và line cắt. Line cắt không bao giờ in ra giấy, nằm ở file riêng để nạp vào máy bế.",
-  "Ở bước 1, đơn sticker có nút Dàn sticker, app điền sẵn size và số lượng theo tên đơn. Chữ sticker trong tên đơn giờ đọc được số lượng.",
-  "Tên file dài được rút gọn bằng dấu chấm chấm, không còn đè lên nhau.",
-  "Đầu trang Cài đặt có khung Chỗ cần điền: bấm nút là tới đúng ô. Các loại decal có thêm khổ A4, A3, 21 x 32,5 và 32,5 x 32,5."
+  "Cài đặt có khoá PASS 6 số: ai cũng xem được, muốn đổi thì phải nhập PASS. Lần đầu người quản lý bấm Đặt PASS 6 số.",
+  "Phần Cài đặt cho thợ in ở bước 2 và 5 số đo máy bế ở mục Sticker cũng cần PASS. Chọn khay, chọn giấy khi in thì không cần.",
+  "Mã API Press sau khi lưu chỉ còn hiện 4 ký tự cuối."
  ]
 }
