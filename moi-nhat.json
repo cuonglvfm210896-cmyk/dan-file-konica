@@ -1,11 +1,14 @@
 {
- "ver": "202612311500",
- "file": "DanFile-202612311500.exe",
- "size": 10468864,
- "sha256": "8e8ecef98470e22adcb7afbf5fbf674fff3027b8ad39742e3f857292a53a775a",
+ "ver": "202612311700",
+ "file": "DanFile-202612311700.exe",
+ "size": 10504192,
+ "sha256": "52c243c482dea83c60295b88088c3b7bd58e8d7810fcb71bea88f9762cc5332f",
  "ghi": [
-  "Nút ⚡ Gom đơn dễ ở bước 1: gom card, hộp card, pos, poster, banner, strip cỡ chuẩn đã rõ cán thành từng nhóm cùng cỡ, giấy, cán, mặt. Bấm 1 nhóm (hoặc In tất cả) là app tick đơn và in gộp.",
-  "Tra cán màng trên Press: nhập mã API Press ở Cài đặt, đơn không ghi cán trong tên sẽ tự hỏi Press (có công đoạn Cán màng là có cán). Đơn có SP cán lẫn không cán thì vẫn chọn tay.",
-  "Hướng dẫn có thêm mục Cách đặt tên thư mục đơn để app tự nhận giấy, cỡ, mặt, cán."
+  "Nút Chọn file thay nút Cập nhật: mở cửa sổ liệt kê mọi đơn của ngày trên Drive, chia theo ca, ghi rõ chưa in hay đã in lúc mấy giờ. Tick đơn (hoặc Chọn tất cả, tick cả ca) rồi bấm In các đơn này thì đơn mới xổ xuống danh sách.",
+  "Đơn in xong tự chuyển vào thư mục xong trong thư mục ngày trên Drive (giữ theo ca). Đơn nhiều sản phẩm chỉ chuyển khi in đủ. Lô bị huỷ thì đơn ở nguyên chỗ.",
+  "In lại đơn đã in: trong cửa sổ Chọn file bấm lọc Đã in, tick đơn, app hỏi lại rồi cho in.",
+  "Đơn chưa có ko- vẫn hiện (chữ mờ) và chọn được. Đơn huy hiệu, quạt, kẹp, photobook, pola, móc khoá hiện nhưng không tick được vì in ngoài app.",
+  "Trên danh sách có ô đặt cán màng cho mọi đơn đã tick và nút Bỏ tất cả. Mục Đang in, đã in ghi rõ mã đơn của từng lô.",
+  "Thêm file từ máy nhớ thư mục lần trước: lần đầu mở tới thư mục đơn của ngày, các lần sau tự mở đúng chỗ đó."
  ]
 }
