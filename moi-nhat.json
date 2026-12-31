@@ -1,11 +1,11 @@
 {
- "ver": "202612312000",
- "file": "DanFile-202612312000.exe",
- "size": 10556416,
- "sha256": "77007066724368c8ce510d8e66320aed99581226598e6c11784c5aa15b4ee9f5",
+ "ver": "202612312100",
+ "file": "DanFile-202612312100.exe",
+ "size": 10652672,
+ "sha256": "da5479b849619454779dd8e706636f4fa981d7536f63db51623cdbcf5ffc892e",
  "ghi": [
-  "Cài đặt có khoá PASS 6 số: ai cũng xem được, muốn đổi thì phải nhập PASS. Lần đầu người quản lý bấm Đặt PASS 6 số.",
-  "Phần Cài đặt cho thợ in ở bước 2 và 5 số đo máy bế ở mục Sticker cũng cần PASS. Chọn khay, chọn giấy khi in thì không cần.",
-  "Mã API Press sau khi lưu chỉ còn hiện 4 ký tự cuối."
+  "Thêm nút Hỏi bot ở thanh đầu: hỏi cách dùng app, gõ mã đơn để biết đơn đang ở đâu, hỏi đơn nào sắp trễ, xem tồn kho 811 và 368. Bot chỉ trả lời, không in và không sửa gì.",
+  "Cài đặt có mục Bot trả lời nhân viên: chọn file config.env của bot Zalo là app tự lấy cả 2 mã.",
+  "Mã Press của bot giờ dùng tra cán màng được: app đọc chữ cán trên tên sản phẩm của đơn Shopee, TikTok 7 ngày gần nhất."
  ]
 }
