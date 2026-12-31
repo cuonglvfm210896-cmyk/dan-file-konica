@@ -1,11 +1,9 @@
 {
- "ver": "202612312100",
- "file": "DanFile-202612312100.exe",
- "size": 10652672,
- "sha256": "da5479b849619454779dd8e706636f4fa981d7536f63db51623cdbcf5ffc892e",
+ "ver": "202612312130",
+ "file": "DanFile-202612312130.exe",
+ "size": 10653696,
+ "sha256": "7de7f1001e871617981e4fa188d1c9456c0dfc86ab7187b82238f15f48bff318",
  "ghi": [
-  "Thêm nút Hỏi bot ở thanh đầu: hỏi cách dùng app, gõ mã đơn để biết đơn đang ở đâu, hỏi đơn nào sắp trễ, xem tồn kho 811 và 368. Bot chỉ trả lời, không in và không sửa gì.",
-  "Cài đặt có mục Bot trả lời nhân viên: chọn file config.env của bot Zalo là app tự lấy cả 2 mã.",
-  "Mã Press của bot giờ dùng tra cán màng được: app đọc chữ cán trên tên sản phẩm của đơn Shopee, TikTok 7 ngày gần nhất."
+  "Bot: sửa tra tồn kho bị lỗi, đơn không còn trong danh sách chưa xong thì nói rõ."
  ]
 }
