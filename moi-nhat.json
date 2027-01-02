@@ -1,12 +1,12 @@
 {
- "ver": "202701021700",
- "file": "DanFile-202701021700.exe",
- "size": 11028992,
- "sha256": "773aa4d4e100f3b8b98647f2f032af489e0b763b77773002f13f4a04268b8878",
+ "ver": "202701021800",
+ "file": "DanFile-202701021800.exe",
+ "size": 11057152,
+ "sha256": "69c4f9238da9c1148444f33f38be86311e8c022a1fb72b413176308c41fc4d53",
  "ghi": [
-  "Chỉnh ảnh ngay trên tờ ở bước 2: bấm vào ảnh, hoặc nút Chỉnh ảnh. Chọn được 1 hay nhiều ảnh, mọi bản của ảnh đó đổi theo.",
-  "Cỡ ảnh: Vừa khung, Thấy hết ảnh hoặc Kích thước gốc. Có 4 nút dời lên, xuống, trái, phải, giữ nút để dời liên tục.",
-  "Xoay 90, 180 độ, lật gương trái phải hoặc trên dưới. Nút Đặt lại ở giữa trả ảnh về như lúc app dàn.",
-  "Ảnh dời xong bị hở trắng thì app báo hở mép nào, mấy mm."
+  "App tự gửi sổ in lên Press: số tờ đã in, tờ in lại, lượt in và số đếm Konica ghi lúc ra ca. Người in không phải làm gì thêm.",
+  "Mất mạng thì app để dành, có mạng tự gửi tiếp. Sổ in trên máy này và file trên Drive vẫn như cũ.",
+  "Quản lý xem trên Press: trang Quản lý, mục Đánh giá NV, phần Giấy in máy Konica.",
+  "Cài đặt, mục Press hiện đã gửi tới đâu. Mã API cần thêm quyền App Dàn file in Konica, Giám đốc bật trên Press."
  ]
 }
