@@ -1,9 +1,10 @@
 {
- "ver": "202701021100",
- "file": "DanFile-202701021100.exe",
- "size": 10664960,
- "sha256": "9c8280267d4909737178cf26f7fcb0f3221d19da66bf46f41ef56e0813583ed9",
+ "ver": "202701021200",
+ "file": "DanFile-202701021200.exe",
+ "size": 10676736,
+ "sha256": "3e4145a28218e822439f8f41eb2a9b5301f0b583c03682a3b55e5130260c5e60",
  "ghi": [
-  "Bot biết thêm: nối máy in Konica, xử lý khi Google Drive tắt, ý nghĩa từng câu báo lỗi, giấy và khay, máy bế, điện thoại người cắt."
+  "Cửa sổ Chọn đơn có nút In file dàn sẵn: đơn đã có PDF dàn sẵn trong thư mục thì in thẳng nguyên tờ, kể cả 2 mặt. App tự ghép mặt trước, mặt sau và tự chọn chiều lật.",
+  "Trên danh sách bước 1 có ô Rộng, Cao, Số lượng mỗi hình: tick đơn, gõ số, bấm Áp cho đơn đã tick để sửa hàng loạt."
  ]
 }
