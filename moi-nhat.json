@@ -1,12 +1,12 @@
 {
- "ver": "202701021400",
- "file": "DanFile-202701021400.exe",
- "size": 10961408,
- "sha256": "d66eab32c398ec0ad79016c8b9786a515f2e9573496effe68c2a3c24409d4d44",
+ "ver": "202701021600",
+ "file": "DanFile-202701021600.exe",
+ "size": 11010560,
+ "sha256": "201bb547bf36fdbfa8c396b32be90e571f9d15cf24d002b61ee3533bfab0ddde",
  "ghi": [
-  "In được thẳng tới máy in cắm USB hoặc máy in đã cài trên PC: Cài đặt, mục Máy in. Có nút In 1 tờ thử.",
-  "Trước khi in phải chọn tên người in. Tên nằm ở nút Người in trên thanh đầu, sang ngày mới app hỏi lại.",
-  "Nút In lại, báo hỏng ở từng lô: chọn đơn, gõ số tờ, chọn lý do. App chỉ in lại đúng các tờ đó.",
-  "Thêm mục Sổ in: số tờ mỗi loại giấy, tờ in lại, tờ hỏng, lượt in theo ngày, tháng, từng người; so với số đếm trên máy Konica; tải file Excel."
+  "Bỏ phần chọn tên người in và chọn lý do in lại. Bấm in là in.",
+  "App tự đếm số tờ đã in, số tờ in lại và hình in dư của từng đơn. Mục Sổ in chuyển vào Cài đặt, quản lý mở bằng PASS.",
+  "Đơn đã in đủ rồi mà gửi lần nữa thì bảng xác nhận nhắc: đã in lúc mấy giờ. Kể cả khi tự thêm lại file bằng tên khác.",
+  "Đóng cửa sổ app thì app hỏi: ra ca hay khởi động lại. Ra ca thì ghi số tổng lượt in đang hiện trên máy Konica."
  ]
 }
