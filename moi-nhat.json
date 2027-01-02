@@ -1,9 +1,9 @@
 {
- "ver": "202612312130",
- "file": "DanFile-202612312130.exe",
- "size": 10653696,
- "sha256": "7de7f1001e871617981e4fa188d1c9456c0dfc86ab7187b82238f15f48bff318",
+ "ver": "202701021100",
+ "file": "DanFile-202701021100.exe",
+ "size": 10664960,
+ "sha256": "9c8280267d4909737178cf26f7fcb0f3221d19da66bf46f41ef56e0813583ed9",
  "ghi": [
-  "Bot: sửa tra tồn kho bị lỗi, đơn không còn trong danh sách chưa xong thì nói rõ."
+  "Bot biết thêm: nối máy in Konica, xử lý khi Google Drive tắt, ý nghĩa từng câu báo lỗi, giấy và khay, máy bế, điện thoại người cắt."
  ]
 }
