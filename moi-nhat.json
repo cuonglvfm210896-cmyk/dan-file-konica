@@ -1,9 +1,12 @@
 {
- "ver": "202701021230",
- "file": "DanFile-202701021230.exe",
- "size": 10694656,
- "sha256": "4c5f2b338fd2d01a433ab95aae4478fdf83a7306e0fd01a7dab114c20ce9e9f9",
+ "ver": "202701021400",
+ "file": "DanFile-202701021400.exe",
+ "size": 10961408,
+ "sha256": "d66eab32c398ec0ad79016c8b9786a515f2e9573496effe68c2a3c24409d4d44",
  "ghi": [
-  "App ghi tình trạng máy (bản app, lô đang in, lỗi) lên thư mục Drive chung để quản lý hỗ trợ từ xa. Không ghi PASS, mã API hay hình khách. Tắt được trong Cài đặt."
+  "In được thẳng tới máy in cắm USB hoặc máy in đã cài trên PC: Cài đặt, mục Máy in. Có nút In 1 tờ thử.",
+  "Trước khi in phải chọn tên người in. Tên nằm ở nút Người in trên thanh đầu, sang ngày mới app hỏi lại.",
+  "Nút In lại, báo hỏng ở từng lô: chọn đơn, gõ số tờ, chọn lý do. App chỉ in lại đúng các tờ đó.",
+  "Thêm mục Sổ in: số tờ mỗi loại giấy, tờ in lại, tờ hỏng, lượt in theo ngày, tháng, từng người; so với số đếm trên máy Konica; tải file Excel."
  ]
 }
