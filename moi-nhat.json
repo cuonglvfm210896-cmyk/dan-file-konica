@@ -1,12 +1,12 @@
 {
- "ver": "202701021600",
- "file": "DanFile-202701021600.exe",
- "size": 11010560,
- "sha256": "201bb547bf36fdbfa8c396b32be90e571f9d15cf24d002b61ee3533bfab0ddde",
+ "ver": "202701021700",
+ "file": "DanFile-202701021700.exe",
+ "size": 11028992,
+ "sha256": "773aa4d4e100f3b8b98647f2f032af489e0b763b77773002f13f4a04268b8878",
  "ghi": [
-  "Bỏ phần chọn tên người in và chọn lý do in lại. Bấm in là in.",
-  "App tự đếm số tờ đã in, số tờ in lại và hình in dư của từng đơn. Mục Sổ in chuyển vào Cài đặt, quản lý mở bằng PASS.",
-  "Đơn đã in đủ rồi mà gửi lần nữa thì bảng xác nhận nhắc: đã in lúc mấy giờ. Kể cả khi tự thêm lại file bằng tên khác.",
-  "Đóng cửa sổ app thì app hỏi: ra ca hay khởi động lại. Ra ca thì ghi số tổng lượt in đang hiện trên máy Konica."
+  "Chỉnh ảnh ngay trên tờ ở bước 2: bấm vào ảnh, hoặc nút Chỉnh ảnh. Chọn được 1 hay nhiều ảnh, mọi bản của ảnh đó đổi theo.",
+  "Cỡ ảnh: Vừa khung, Thấy hết ảnh hoặc Kích thước gốc. Có 4 nút dời lên, xuống, trái, phải, giữ nút để dời liên tục.",
+  "Xoay 90, 180 độ, lật gương trái phải hoặc trên dưới. Nút Đặt lại ở giữa trả ảnh về như lúc app dàn.",
+  "Ảnh dời xong bị hở trắng thì app báo hở mép nào, mấy mm."
  ]
 }
